@@ -1,0 +1,223 @@
+/* WTFtnc Extension Styles */
+
+.wtftnc-widget {
+  margin: 12px 0;
+  padding: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  max-width: 600px;
+  z-index: 999999;
+}
+
+.wtftnc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.wtftnc-logo {
+  font-weight: 700;
+  font-size: 16px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.wtftnc-analyze-btn {
+  background: white;
+  color: #667eea;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.wtftnc-analyze-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.wtftnc-content {
+  margin-top: 16px;
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  color: #333;
+}
+
+.wtftnc-loading {
+  text-align: center;
+  padding: 20px;
+  color: #667eea;
+  font-weight: 500;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.wtftnc-summary-title {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #667eea;
+}
+
+.wtftnc-summary-text {
+  line-height: 1.6;
+  color: #444;
+  font-size: 14px;
+  background: #f8f9ff;
+  padding: 12px;
+  border-radius: 6px;
+  border-left: 4px solid #667eea;
+}
+
+.wtftnc-chat {
+  margin-top: 16px;
+  border-top: 2px solid #f0f0f0;
+  padding-top: 16px;
+}
+
+.wtftnc-messages {
+  max-height: 250px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+  padding: 8px;
+  background: #fafafa;
+  border-radius: 6px;
+}
+
+.wtftnc-message {
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.wtftnc-user-msg {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.wtftnc-ai-msg {
+  background: #f3e5f5;
+  color: #6a1b9a;
+}
+
+.wtftnc-input-container {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.wtftnc-chat-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.wtftnc-chat-input:focus {
+  border-color: #667eea;
+}
+
+.wtftnc-send-btn {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-size: 14px;
+}
+
+.wtftnc-send-btn:hover {
+  background: #5568d3;
+}
+
+.wtftnc-quick-questions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.wtftnc-quick-q {
+  background: white;
+  border: 2px solid #667eea;
+  color: #667eea;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.wtftnc-quick-q:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.wtftnc-close-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 12px;
+  transition: background 0.3s ease;
+  font-size: 14px;
+}
+
+.wtftnc-close-btn:hover {
+  background: #d32f2f;
+}
+
+.wtftnc-error {
+  color: #f44336;
+  padding: 12px;
+  background: #ffebee;
+  border-radius: 6px;
+  font-size: 14px;
+  border-left: 4px solid #f44336;
+}
+
+/* Scrollbar styling for chat messages */
+.wtftnc-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.wtftnc-messages::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 3px;
+}
+
+.wtftnc-messages::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 3px;
+}
+
+.wtftnc-messages::-webkit-scrollbar-thumb:hover {
+  background: #5568d3;
+}

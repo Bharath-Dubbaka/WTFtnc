@@ -1,0 +1,25 @@
+{
+   "manifest_version": 3,
+   "name": "WTFtnc - Terms & Conditions Explainer",
+   "version": "1.0.0",
+   "description": "Understand terms and conditions with AI-powered summaries on every signup page",
+
+   "permissions": ["storage", "activeTab"],
+   "host_permissions": ["https://generativelanguage.googleapis.com/*"],
+   "background": {
+      "service_worker": "background.js"
+   },
+
+   "content_scripts": [
+      {
+         "matches": ["<all_urls>"],
+         "js": ["content.js"],
+         "css": ["styles.css"],
+         "run_at": "document_idle"
+      }
+   ],
+
+   "action": {
+      "default_popup": "popup.html"
+   }
+}
